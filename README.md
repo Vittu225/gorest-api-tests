@@ -37,7 +37,7 @@ gorest-api-tests/
 
 1. **Клонируйте репозиторий и перейдите в папку проекта:**
    ```bash
-   git clone <ссылка_на_твой_репозиторий>
+   git clone <https://github.com/Vittu225/gorest-api-tests>
    cd gorest-api-tests
    ```
 
